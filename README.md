@@ -2,11 +2,15 @@
 
 This is a section of the Cyfrin Solidity Course.
 
-*[⭐️ Updraft | Foundry Fund Me](https://updraft.cyfrin.io/courses/foundry/foundry-fund-me/fund-me-project-setup)*
+1. Proper README 
+2. Integration tests
+   1. PIT STOP! how to make running these scripts easier?
+3. Programatic verification
+4. Push to GitHub
 
 # About
 
-This is a minimal project allowing users to fund the contract owner with donations. The smart contract accepts ETH as donations, denominated in USD. Donations have a minimal USD value, otherwise they are rejected. The value is priced using a Chainlink price feed, and the smart contract keeps track of doners in case they are to be rewarded in the future.
+Ini adalah aplikasi crowdsourcing
 
 - [Foundry Fund Me](#foundry-fund-me)
 - [Getting Started](#getting-started)
@@ -45,16 +49,10 @@ This is a minimal project allowing users to fund the contract owner with donatio
 ## Quickstart
 
 ```
-git clone https://github.com/Cyfrin/foundry-fund-me-cu
+git clone https://github.com/ahyaamrulloh/foundry-fund-me
 cd foundry-fund-me-cu
 make
 ```
-
-### Optional Gitpod
-
-If you can't or don't want to run and install locally, you can work with this repo in Gitpod. If you do this, you can skip the `clone this repo` part.
-
-[![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#github.com/PatrickAlphaC/foundry-fund-me-cu)
 
 # Usage
 
